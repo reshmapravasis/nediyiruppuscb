@@ -2,13 +2,13 @@
 mysqli_report(MYSQLI_REPORT_OFF);
 
 
-// $user = "root";         
-// $pass = "admin@123";             
+$user = "root";         
+$pass = "admin@123";             
+$db   = "nediyiruppu";
+// $host = "localhost";
+// $user = "nediyiru_user_nedi";          // change if hosting
+// $pass = "nediyiru_user_nedi";              // change if hosting
 // $db   = "nediyiru_db_nedi";
-$host = "localhost";
-$user = "nediyiru_user_nedi";          // change if hosting
-$pass = "nediyiru_user_nedi";              // change if hosting
-$db   = "nediyiru_db_nedi";
 
 $conn = mysqli_connect($host, $user, $pass, $db);
 
