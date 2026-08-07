@@ -84,7 +84,7 @@
 
         <section id="about" class="py-16 px-10 max-w-7xl mx-auto">
             <h2 class="text-4xl md:text-5xl font-extrabold text-center mb-16 text-transparent bg-clip-text bg-gradient-to-r from-blue-900 to-green-600">
-                Who are We?
+                Who are We??
             </h2>
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="relative rounded-[2rem] overflow-hidden shadow-2xl group">
