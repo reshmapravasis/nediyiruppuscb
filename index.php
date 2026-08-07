@@ -205,6 +205,9 @@
                     <p class="text-gray-600 text-sm">Utility bill payments, insurance, digital services and more under one roof.</p>
                 </div>
             </div>
+            <div class="text-center mt-12">
+                <a href="services.php" class="inline-flex items-center bg-blue-900 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700 transition-colors shadow-lg">View All Services</a>
+            </div>
         </section>
     </main>
     <div id="footer-placeholder"></div>
