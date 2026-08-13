@@ -37,6 +37,7 @@ session_start();
                 overflow: hidden;
                 width: 100%;
                 padding: 1rem 0;
+                touch-action: pan-y;
             }
             .scroll-track {
                 display: flex;
@@ -44,9 +45,13 @@ session_start();
                 padding-right: 2rem;
                 min-width: max-content;
                 animation: scroll 30s linear infinite;
+                will-change: transform;
             }
-            .scroll-wrapper:hover .scroll-track {
-                animation-play-state: paused;
+            /* Only pause on hover for devices that support mouse hover */
+            @media (hover: hover) {
+                .scroll-wrapper:hover .scroll-track {
+                    animation-play-state: paused;
+                }
             }
         </style>
 
@@ -266,6 +271,23 @@ session_start();
     </main>
     <div id="footer-placeholder"></div>
     <script>
+        // Mobile Touch Pause / Auto-resume Handler
+        const scrollWrapper = document.querySelector('.scroll-wrapper');
+        if (scrollWrapper) {
+            const scrollTracks = document.querySelectorAll('.scroll-track');
+            scrollWrapper.addEventListener('touchstart', () => {
+                scrollTracks.forEach(track => track.style.animationPlayState = 'paused');
+            }, { passive: true });
+
+            scrollWrapper.addEventListener('touchend', () => {
+                scrollTracks.forEach(track => track.style.animationPlayState = 'running');
+            }, { passive: true });
+
+            scrollWrapper.addEventListener('touchcancel', () => {
+                scrollTracks.forEach(track => track.style.animationPlayState = 'running');
+            }, { passive: true });
+        }
+
         // COMPONENT LOADER LOGIC
         function loadComponent(id, file) {
             fetch(file)
