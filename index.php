@@ -177,36 +177,172 @@
             </div>
         </section>
 
-        <section id="services" class="py-16 px-10 bg-gray-50">
-            <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Our Services</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 text-center border-b-4 border-yellow-500 group">
-                    <div class="w-20 h-20 mx-auto bg-yellow-50 rounded-full flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">✨</div>
-                    <h3 class="text-xl font-bold text-blue-900 mb-2">Gold Loan</h3>
-                    <h4 class="text-green-600 font-bold mb-3">Instant Cash</h4>
-                    <p class="text-gray-600 text-sm">Highest per-gram rate with minimum documentation for your immediate needs.</p>
+        <section id="services" class="py-20 px-6 sm:px-10 bg-gradient-to-b from-gray-50 via-slate-50 to-blue-50/20 relative overflow-hidden">
+            <!-- Background Ambient Glow -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-100/40 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto relative z-10">
+                <!-- Section Header -->
+                <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Our Services</h2>
+
+                <!-- 4 Column Modern Icon Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                    <!-- Card 1: Gold Loan -->
+                    <div class="group relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-gray-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.07)] hover:shadow-2xl hover:shadow-yellow-500/15 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                        <!-- Top Glowing Accent -->
+                        <div class="absolute -top-12 -right-12 w-28 h-28 bg-yellow-400/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
+
+                        <div>
+                            <!-- Icon Box -->
+                            <div class="relative mb-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-yellow-400 to-amber-200 flex items-center justify-center shadow-lg shadow-yellow-500/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                                    <svg class="w-8 h-8 text-yellow-950" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                </div>
+                                <span class="absolute -top-1 -right-1 text-xs font-bold bg-yellow-100 text-yellow-800 border border-yellow-300/50 px-2.5 py-0.5 rounded-full shadow-sm">
+                                    Instant Cash
+                                </span>
+                            </div>
+
+                            <h3 class="text-2xl font-bold text-blue-900 mb-3 group-hover:text-yellow-600 transition-colors">
+                                Gold Loan
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                Highest per-gram rate with minimum documentation for your immediate needs.
+                            </p>
+                        </div>
+
+                        <!-- Card Footer / Link -->
+                        <a href="gold-loan.php" class="inline-flex items-center gap-2 text-yellow-600 font-bold text-sm group-hover:gap-3 transition-all pt-4 border-t border-gray-100">
+                            <span>Explore Details</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-yellow-400 to-amber-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    </div>
+
+                    <!-- Card 2: Deposits -->
+                    <div class="group relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-gray-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.07)] hover:shadow-2xl hover:shadow-green-500/15 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                        <!-- Top Glowing Accent -->
+                        <div class="absolute -top-12 -right-12 w-28 h-28 bg-green-500/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
+
+                        <div>
+                            <!-- Icon Box -->
+                            <div class="relative mb-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-green-500 to-emerald-200 flex items-center justify-center shadow-lg shadow-green-500/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                                    <svg class="w-8 h-8 text-green-950" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                                    </svg>
+                                </div>
+                                <span class="absolute -top-1 -right-1 text-xs font-bold bg-green-100 text-green-800 border border-green-300/50 px-2.5 py-0.5 rounded-full shadow-sm">
+                                    High Returns
+                                </span>
+                            </div>
+
+                            <h3 class="text-2xl font-bold text-blue-900 mb-3 group-hover:text-green-600 transition-colors">
+                                Deposits
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                Secure your future with our various saving and fixed deposit schemes.
+                            </p>
+                        </div>
+
+                        <!-- Card Footer / Link -->
+                        <a href="deposits.php" class="inline-flex items-center gap-2 text-green-600 font-bold text-sm group-hover:gap-3 transition-all pt-4 border-t border-gray-100">
+                            <span>Explore Details</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-green-500 to-emerald-600 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    </div>
+
+                    <!-- Card 3: Loans & Advances -->
+                    <div class="group relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-gray-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.07)] hover:shadow-2xl hover:shadow-blue-500/15 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                        <!-- Top Glowing Accent -->
+                        <div class="absolute -top-12 -right-12 w-28 h-28 bg-blue-500/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
+
+                        <div>
+                            <!-- Icon Box -->
+                            <div class="relative mb-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-blue-600 to-cyan-200 flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                                    <svg class="w-8 h-8 text-blue-950" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                    </svg>
+                                </div>
+                                <span class="absolute -top-1 -right-1 text-xs font-bold bg-blue-100 text-blue-800 border border-blue-300/50 px-2.5 py-0.5 rounded-full shadow-sm">
+                                    Easy Processing
+                                </span>
+                            </div>
+
+                            <h3 class="text-2xl font-bold text-blue-900 mb-3 group-hover:text-blue-600 transition-colors">
+                                Loans & Advances
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                Low interest rates and flexible repayment options for your personal dreams.
+                            </p>
+                        </div>
+
+                        <!-- Card Footer / Link -->
+                        <a href="loans.php" class="inline-flex items-center gap-2 text-blue-600 font-bold text-sm group-hover:gap-3 transition-all pt-4 border-t border-gray-100">
+                            <span>Explore Details</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 to-cyan-600 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    </div>
+
+                    <!-- Card 4: Non Banking Services -->
+                    <div class="group relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-gray-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.07)] hover:shadow-2xl hover:shadow-purple-500/15 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                        <!-- Top Glowing Accent -->
+                        <div class="absolute -top-12 -right-12 w-28 h-28 bg-purple-500/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
+
+                        <div>
+                            <!-- Icon Box -->
+                            <div class="relative mb-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-purple-600 to-indigo-200 flex items-center justify-center shadow-lg shadow-purple-500/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                                    <svg class="w-8 h-8 text-purple-950" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <span class="absolute -top-1 -right-1 text-xs font-bold bg-purple-100 text-purple-800 border border-purple-300/50 px-2.5 py-0.5 rounded-full shadow-sm">
+                                    Value Added
+                                </span>
+                            </div>
+
+                            <h3 class="text-2xl font-bold text-blue-900 mb-3 group-hover:text-purple-600 transition-colors">
+                                Non Banking Services
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                Utility bill payments, insurance, digital services and more under one roof.
+                            </p>
+                        </div>
+
+                        <!-- Card Footer / Link -->
+                        <a href="non-banking.php" class="inline-flex items-center gap-2 text-purple-600 font-bold text-sm group-hover:gap-3 transition-all pt-4 border-t border-gray-100">
+                            <span>Explore Details</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-purple-500 to-indigo-600 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    </div>
+
                 </div>
-                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 text-center border-b-4 border-green-500 group">
-                    <div class="w-20 h-20 mx-auto bg-green-50 rounded-full flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">💰</div>
-                    <h3 class="text-xl font-bold text-blue-900 mb-2">Deposits</h3>
-                    <h4 class="text-green-600 font-bold mb-3">High Returns</h4>
-                    <p class="text-gray-600 text-sm">Secure your future with our various saving and fixed deposit schemes.</p>
+
+                <!-- Bottom CTA Button -->
+                <div class="text-center mt-14">
+                    <a href="services.php" class="inline-flex items-center gap-3 bg-gradient-to-r from-blue-900 to-green-700 text-white font-bold px-8 py-3.5 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 group">
+                        <span>View All Services</span>
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
                 </div>
-                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 text-center border-b-4 border-blue-500 group">
-                    <div class="w-20 h-20 mx-auto bg-blue-50 rounded-full flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">🏠</div>
-                    <h3 class="text-xl font-bold text-blue-900 mb-2">Loans & Advances</h3>
-                    <h4 class="text-green-600 font-bold mb-3">Easy Processing</h4>
-                    <p class="text-gray-600 text-sm">Low interest rates and flexible repayment options for your personal dreams.</p>
-                </div>
-                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 text-center border-b-4 border-purple-500 group">
-                    <div class="w-20 h-20 mx-auto bg-purple-50 rounded-full flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">📱</div>
-                    <h3 class="text-xl font-bold text-blue-900 mb-2">Non Banking Services</h3>
-                    <h4 class="text-green-600 font-bold mb-3">Value Added</h4>
-                    <p class="text-gray-600 text-sm">Utility bill payments, insurance, digital services and more under one roof.</p>
-                </div>
-            </div>
-            <div class="text-center mt-12">
-                <a href="services.php" class="inline-flex items-center bg-blue-900 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700 transition-colors shadow-lg">View All Services</a>
             </div>
         </section>
     </main>
